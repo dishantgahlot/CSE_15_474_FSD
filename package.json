@@ -1,0 +1,45 @@
+{
+  "name": "cse-15-474-fsd",
+  "version": "1.0.0",
+  "description": "MongoDB + Express.js experiments for CSE 15-474 Full Stack Development course",
+  "main": "index.js",
+  "scripts": {
+    "exp6": "node Experiment-6/exp6.js",
+    "exp7": "node Experiment-7/setup-db.js",
+    "exp8": "node Experiment-8/exp8.js",
+    "exp9": "node Experiment-9/exp9.js",
+    "test:api": "node Experiment-9/test-api.js",
+    "start": "node Experiment-9/exp9.js",
+    "dev": "nodemon Experiment-9/exp9.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "nodejs",
+    "rest-api",
+    "crud",
+    "cse-15-474",
+    "fsd",
+    "experiments"
+  ],
+  "author": "Dishant Gahlot",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongodb": "^6.3.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/CSE_15_474_FSD.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/CSE_15_474_FSD/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/CSE_15_474_FSD#readme"
+}

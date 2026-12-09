@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Express.js Server</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about" class="active">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h1>About This Experiment</h1>
+        <p>This experiment demonstrates how to serve static HTML files using Express.js and the Node.js <code>fs</code> module.</p>
+
+        <div class="card">
+            <h3>Key Concepts</h3>
+            <ul>
+                <li><strong>Express.js</strong> - Fast, unopinionated web framework for Node.js</li>
+                <li><strong>fs.readFile()</strong> - Asynchronously reads file contents</li>
+                <li><strong>Route Handlers</strong> - Functions that handle specific HTTP routes</li>
+                <li><strong>Path Module</strong> - Handles file paths cross-platform</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>How It Works</h3>
+            <ol>
+                <li>Express creates route handlers for <code>/</code>, <code>/about</code>, <code>/contact</code></li>
+                <li>Each handler uses <code>fs.readFile()</code> to read the corresponding HTML file</li>
+                <li>The file content is sent as the HTTP response</li>
+                <li>Error handling returns 500 if file reading fails</li>
+            </ol>
+        </div>
+    </div>
+    <footer>
+        <p>Experiment 6 - Express.js HTML Server</p>
+    </footer>
+</body>
+</html>
